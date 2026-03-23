@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &1824124933702315011
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2403531580045938592, guid: 9b862d83c0e1cbe4a96a716acf41b194, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2403531580045938592, guid: 9b862d83c0e1cbe4a96a716acf41b194, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2403531580045938592, guid: 9b862d83c0e1cbe4a96a716acf41b194, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2403531580045938592, guid: 9b862d83c0e1cbe4a96a716acf41b194, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.63
+      objectReference: {fileID: 0}
+    - target: {fileID: 5467986781825922270, guid: 9b862d83c0e1cbe4a96a716acf41b194, type: 3}
+      propertyPath: m_Name
+      value: FireProjectile Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 6522137542476309367, guid: 9b862d83c0e1cbe4a96a716acf41b194, type: 3}
+      propertyPath: damage
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 7142907078652057178, guid: 9b862d83c0e1cbe4a96a716acf41b194, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7142907078652057178, guid: 9b862d83c0e1cbe4a96a716acf41b194, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7142907078652057178, guid: 9b862d83c0e1cbe4a96a716acf41b194, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7142907078652057178, guid: 9b862d83c0e1cbe4a96a716acf41b194, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 14.14233
+      objectReference: {fileID: 0}
+    - target: {fileID: 7142907078652057178, guid: 9b862d83c0e1cbe4a96a716acf41b194, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.54428
+      objectReference: {fileID: 0}
+    - target: {fileID: 7142907078652057178, guid: 9b862d83c0e1cbe4a96a716acf41b194, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 7.58045
+      objectReference: {fileID: 0}
+    - target: {fileID: 7142907078652057178, guid: 9b862d83c0e1cbe4a96a716acf41b194, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7142907078652057178, guid: 9b862d83c0e1cbe4a96a716acf41b194, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7142907078652057178, guid: 9b862d83c0e1cbe4a96a716acf41b194, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7142907078652057178, guid: 9b862d83c0e1cbe4a96a716acf41b194, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7142907078652057178, guid: 9b862d83c0e1cbe4a96a716acf41b194, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7142907078652057178, guid: 9b862d83c0e1cbe4a96a716acf41b194, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7142907078652057178, guid: 9b862d83c0e1cbe4a96a716acf41b194, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7703261881761824734, guid: 9b862d83c0e1cbe4a96a716acf41b194, type: 3}
+      propertyPath: m_Radius
+      value: 1.895184
+      objectReference: {fileID: 0}
+    - target: {fileID: 7703261881761824734, guid: 9b862d83c0e1cbe4a96a716acf41b194, type: 3}
+      propertyPath: m_Center.x
+      value: -0.24291754
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9b862d83c0e1cbe4a96a716acf41b194, type: 3}
